@@ -1,0 +1,10 @@
+CS-1 2 Computer Literacy
+CS-31 4 Java Programming
+CS-4 3 Introduction to Artificial Intelligent
+CS-7 4 Python Programming
+CIS001 2 Computer Literacy
+CIS010 5 Computer Programming Lab
+MATH101 3 Calculus I
+ENGL200 3 Technical Writing
+HIST150 3 World History
+PHYS101 4 Physics I
